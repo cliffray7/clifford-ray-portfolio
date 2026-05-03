@@ -1,0 +1,31 @@
+{
+  "name": "Clifford Ray",
+  "title": "Developer & Creator",
+  "about": "Passionate about crafting immersive digital experiences with a dark, cinematic flair. Specializing in web development, UI/UX design, and innovative projects that push the boundaries of creativity.",
+  "skills": ["JavaScript", "HTML", "CSS", "React", "Node.js", "Python"],
+  "projects": [
+    {
+      "title": "Cinematic Web App",
+      "description": "A web application with dark themes and cinematic animations.",
+      "image": "https://via.placeholder.com/400x300/000000/ffffff?text=Cinematic+App",
+      "link": "#"
+    },
+    {
+      "title": "Portfolio Site",
+      "description": "This very portfolio website showcasing dark aesthetic.",
+      "image": "https://via.placeholder.com/400x300/000000/ffffff?text=Portfolio",
+      "link": "#"
+    },
+    {
+      "title": "Interactive Story",
+      "description": "An interactive narrative with cinematic storytelling.",
+      "image": "https://via.placeholder.com/400x300/000000/ffffff?text=Story",
+      "link": "#"
+    }
+  ],
+  "contact": {
+    "email": "clifford.ray@example.com",
+    "github": "https://github.com/cliffordray",
+    "linkedin": "https://linkedin.com/in/cliffordray"
+  }
+}

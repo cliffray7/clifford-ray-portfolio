@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clifford Ray | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a href="#hero" class="logo">CR<span>._</span></a>
+    <ul class="nav-links">
+      <li><a href="#hero" data-num="01">home</a></li>
+      <li><a href="#skills" data-num="02">expertise</a></li>
+      <li><a href="#projects" data-num="03">work</a></li>
+      <li><a href="#experience" data-num="04">experience</a></li>
+      <li><a href="#contact" data-num="05">contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="hero-bg"></div>
+
+      <div class="geo-scene" aria-hidden="true">
+        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" role="img">
+          <defs>
+            <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#1a2a3a" />
+              <stop offset="100%" stop-color="#0d1117" />
+            </linearGradient>
+            <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.8" />
+              <stop offset="100%" stop-color="#004d6b" />
+            </linearGradient>
+            <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ff6b35" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="#7a2a0a" />
+            </linearGradient>
+            <linearGradient id="g4" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#1a2a3a" />
+              <stop offset="100%" stop-color="#243040" />
+            </linearGradient>
+            <filter id="glow">
+              <feGaussianBlur stdDeviation="6" result="blur" />
+              <feComposite in="SourceGraphic" in2="blur" operator="over" />
+            </filter>
+          </defs>
+
+          <g class="cube cube-large">
+            <polygon points="120,160 240,100 360,160 360,320 240,380 120,320" fill="url(#g1)" stroke="rgba(0,229,255,0.15)" stroke-width="1" />
+            <polygon points="120,160 240,100 240,260 120,320" fill="#0d1a25" stroke="rgba(0,229,255,0.1)" stroke-width="0.5" />
+            <polygon points="240,100 360,160 360,320 240,260" fill="#0a1520" stroke="rgba(0,229,255,0.1)" stroke-width="0.5" />
+            <polygon points="120,320 240,380 360,320 240,260" fill="#060d15" stroke="rgba(0,229,255,0.08)" stroke-width="0.5" />
+          </g>
+
+          <g class="cube cube-small-top">
+            <polygon points="330,60 400,30 440,60 440,130 370,160 300,130" fill="url(#g4)" stroke="rgba(0,229,255,0.2)" stroke-width="1" />
+            <polygon points="300,130 370,160 370,90 300,60" fill="#1a2a35" stroke="rgba(0,229,255,0.15)" stroke-width="0.5" />
+          </g>
+
+          <g filter="url(#glow)" class="sphere">
+            <circle cx="310" cy="180" r="22" fill="url(#g3)" />
+            <circle cx="305" cy="174" r="8" fill="rgba(255,200,150,0.7)" />
+          </g>
+
+          <g class="cube cube-small-bottom">
+            <polygon points="130,360 190,335 230,360 230,400 170,425 110,400" fill="#141e28" stroke="rgba(0,229,255,0.12)" stroke-width="1" />
+            <polygon points="110,400 170,425 170,385 110,360" fill="#0d1820" />
+          </g>
+
+          <line x1="240" y1="100" x2="310" y2="180" stroke="rgba(0,229,255,0.15)" stroke-width="0.5" stroke-dasharray="4 4" />
+          <line x1="370" y1="160" x2="310" y2="180" stroke="rgba(0,229,255,0.1)" stroke-width="0.5" stroke-dasharray="4 4" />
+          <circle cx="120" cy="160" r="3" fill="rgba(0,229,255,0.6)" />
+          <circle cx="360" cy="160" r="2" fill="rgba(0,229,255,0.4)" />
+          <circle cx="240" cy="380" r="2.5" fill="rgba(0,229,255,0.3)" />
+          <circle cx="300" cy="60" r="2" fill="rgba(255,107,53,0.5)" />
+        </svg>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-tag">AVAILABLE FOR WORK</div>
+        <h1 class="hero-name">CLIFFORD<br />RAY</h1>
+        <p class="hero-sub">SOFTWARE ENGINEER | FULL STACK | SYSTEMS ARCHITECT</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">VIEW MY WORK ↓</a>
+          <a href="#contact" class="btn-outline">GET IN TOUCH</a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-line"></div>
+        SCROLL
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div>
+        <div class="section-label">ABOUT ME</div>
+        <h2 class="section-title">ENGINEER.<br />BUILDER.<br />PROBLEM SOLVER.</h2>
+        <div class="about-text reveal">
+          <p>I'm a <strong>full-stack software engineer</strong> who loves crafting digital products that sit at the intersection of performance, design, and usability. I've been writing code for over 6 years and I still get excited when the terminal runs green.</p>
+          <p>My approach is pragmatic: choose the right tool for the job, ship fast, iterate faster. Whether it's a microservice in Go or a pixel-perfect React component, <strong>quality is non-negotiable</strong>.</p>
+          <p>When I'm not building, I'm contributing to open source, reading about distributed systems, or mentoring junior developers in my community.</p>
+          <a href="resume.pdf" class="btn-outline btn-compact">↓ DOWNLOAD RESUME</a>
+        </div>
+      </div>
+
+      <div class="stats-grid reveal">
+        <div class="stat-box">
+          <div class="stat-num">6+</div>
+          <div class="stat-label">YEARS EXPERIENCE</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">40+</div>
+          <div class="stat-label">PROJECTS SHIPPED</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">12</div>
+          <div class="stat-label">OPEN SOURCE REPOS</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">3</div>
+          <div class="stat-label">COUNTRIES WORKED IN</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-label">EXPERTISE</div>
+      <h2 class="section-title">SKILLS & TOOLS</h2>
+      <div class="skills-grid reveal">
+        <article class="skill-category">
+          <h3 class="skill-cat-title">LANGUAGES</h3>
+          <ul class="skill-list">
+            <li>JavaScript / TypeScript</li>
+            <li>Python</li>
+            <li>Go</li>
+            <li>Rust</li>
+            <li>SQL</li>
+            <li>Bash / Shell</li>
+          </ul>
+        </article>
+        <article class="skill-category">
+          <h3 class="skill-cat-title">FRAMEWORKS</h3>
+          <ul class="skill-list">
+            <li>React / Next.js</li>
+            <li>Node.js / Express</li>
+            <li>FastAPI / Django</li>
+            <li>GraphQL / REST</li>
+            <li>Tailwind CSS</li>
+            <li>React Native</li>
+          </ul>
+        </article>
+        <article class="skill-category">
+          <h3 class="skill-cat-title">DATABASES</h3>
+          <ul class="skill-list">
+            <li>PostgreSQL</li>
+            <li>MongoDB</li>
+            <li>Redis</li>
+            <li>Elasticsearch</li>
+            <li>Supabase</li>
+            <li>Prisma ORM</li>
+          </ul>
+        </article>
+        <article class="skill-category">
+          <h3 class="skill-cat-title">DEVOPS & CLOUD</h3>
+          <ul class="skill-list">
+            <li>AWS (EC2, S3, Lambda)</li>
+            <li>Docker / Kubernetes</li>
+            <li>CI/CD | GitHub Actions</li>
+            <li>Vercel / Railway</li>
+            <li>Nginx / Cloudflare</li>
+            <li>Terraform</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-label">SELECTED WORK</div>
+      <h2 class="section-title">PROJECTS</h2>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-num">
+            <div class="project-index">01</div>
+            <div class="project-tags">
+              <span class="tag">REACT</span>
+              <span class="tag">NODE.JS</span>
+              <span class="tag">POSTGRESQL</span>
+              <span class="tag">STRIPE</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-role">LEAD ENGINEER | FULL STACK</div>
+            <h3 class="project-title">SYNCFLOW | TEAM COLLABORATION PLATFORM</h3>
+            <p class="project-problem"><strong>THE PROBLEM:</strong> Remote teams struggled with fragmented communication across Slack, Notion, and Jira, so context constantly got lost between tools.</p>
+            <div class="project-challenge">
+              <strong>CHALLENGE / SOLUTION</strong>
+              Real-time sync across 10,000+ concurrent users was causing race conditions. I redesigned the event queue using Redis Pub/Sub with idempotency keys, reducing duplicate events by 99.7% and latency from 800ms to under 60ms.
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><span class="arrow">↗</span> LIVE DEMO</a>
+              <a href="https://github.com/cliffordray" class="project-link" target="_blank" rel="noreferrer"><span class="arrow">↗</span> SOURCE CODE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-num">
+            <div class="project-index">02</div>
+            <div class="project-tags">
+              <span class="tag">PYTHON</span>
+              <span class="tag">FASTAPI</span>
+              <span class="tag">OPENAI</span>
+              <span class="tag">NEXT.JS</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-role">SOLO DEVELOPER | AI / BACKEND</div>
+            <h3 class="project-title">LEGALPILOT | AI CONTRACT ANALYZER</h3>
+            <p class="project-problem"><strong>THE PROBLEM:</strong> Freelancers and small businesses sign contracts without fully understanding the risks, while legal review prices many people out entirely.</p>
+            <div class="project-challenge">
+              <strong>CHALLENGE / SOLUTION</strong>
+              PDF parsing accuracy was poor with standard libraries. I built a hybrid extraction pipeline combining pdfplumber with GPT-4 Vision for scanned documents, achieving 96% clause detection accuracy.
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><span class="arrow">↗</span> LIVE DEMO</a>
+              <a href="https://github.com/cliffordray" class="project-link" target="_blank" rel="noreferrer"><span class="arrow">↗</span> SOURCE CODE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-num">
+            <div class="project-index">03</div>
+            <div class="project-tags">
+              <span class="tag">REACT NATIVE</span>
+              <span class="tag">GO</span>
+              <span class="tag">REDIS</span>
+              <span class="tag">AWS</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-role">BACKEND LEAD | MOBILE</div>
+            <h3 class="project-title">TRACKR | REAL-TIME LOGISTICS TRACKER</h3>
+            <p class="project-problem"><strong>THE PROBLEM:</strong> A logistics company tracking 5,000 daily deliveries had no real-time visibility, creating constant support load and inefficient routing.</p>
+            <div class="project-challenge">
+              <strong>CHALLENGE / SOLUTION</strong>
+              GPS polling every 5 seconds from 5,000 devices overwhelmed the server. I implemented geohash-based spatial indexing and batched updates using Go routines, dropping CPU usage 74%.
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><span class="arrow">↗</span> LIVE DEMO</a>
+              <a href="https://github.com/cliffordray" class="project-link" target="_blank" rel="noreferrer"><span class="arrow">↗</span> SOURCE CODE</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-num">
+            <div class="project-index">04</div>
+            <div class="project-tags">
+              <span class="tag">NEXT.JS</span>
+              <span class="tag">SUPABASE</span>
+              <span class="tag">TYPESCRIPT</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-role">FULL STACK | SOLO PROJECT</div>
+            <h3 class="project-title">DEVFOLIO | OPEN SOURCE PORTFOLIO CMS</h3>
+            <p class="project-problem"><strong>THE PROBLEM:</strong> Developers waste hours setting up portfolio sites from scratch. Most templates are bloated, slow, and hard to customize.</p>
+            <div class="project-challenge">
+              <strong>CHALLENGE / SOLUTION</strong>
+              I designed a layered config system, with JSON for content and CSS variables for theming, so most customizations require zero code changes while developers keep full control.
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><span class="arrow">↗</span> LIVE DEMO</a>
+              <a href="https://github.com/cliffordray" class="project-link" target="_blank" rel="noreferrer"><span class="arrow">↗</span> SOURCE CODE</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-label">CAREER</div>
+      <h2 class="section-title">EXPERIENCE</h2>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="tl-date">2022 | PRESENT</div>
+          <div>
+            <h3 class="tl-company">AXIOM LABS</h3>
+            <div class="tl-role">Senior Software Engineer</div>
+            <p class="tl-desc">Led a team of 4 engineers building a B2B SaaS platform serving 200+ enterprise clients. Architected multi-tenant infrastructure on AWS, designed GraphQL APIs handling 10M+ requests/day, and reduced CI/CD pipeline time by 65%.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="tl-date">2020 | 2022</div>
+          <div>
+            <h3 class="tl-company">TECHBRIDGE AFRICA</h3>
+            <div class="tl-role">Full Stack Developer</div>
+            <p class="tl-desc">Built fintech solutions for underbanked communities across East Africa. Developed an offline-first mobile app using React Native and SQLite that processed transactions without connectivity and synced when reconnected.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="tl-date">2019 | 2020</div>
+          <div>
+            <h3 class="tl-company">FREELANCE</h3>
+            <div class="tl-role">Frontend Developer & Consultant</div>
+            <p class="tl-desc">Partnered with startups and agencies to deliver high-quality web products. Specialized in React performance optimization, profiling and resolving bottlenecks that reduced load times by up to 80%.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-label">LET'S TALK</div>
+      <h2 class="section-title">GET IN TOUCH</h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p>I'm currently open to new opportunities, whether it's a full-time role, a contract, or an interesting open source collaboration. If you have something exciting, I want to hear about it.</p>
+          <div class="contact-links">
+            <a href="mailto:cliffordray@email.com" class="contact-link">
+              <span class="contact-link-icon">@</span>
+              cliffordray@email.com
+            </a>
+            <a href="https://linkedin.com/in/cliffordray" class="contact-link" target="_blank" rel="noreferrer">
+              <span class="contact-link-icon">in</span>
+              linkedin.com/in/cliffordray
+            </a>
+            <a href="https://github.com/cliffordray" class="contact-link" target="_blank" rel="noreferrer">
+              <span class="contact-link-icon">&lt;/&gt;</span>
+              github.com/cliffordray
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" action="mailto:cliffordray@email.com" method="post" enctype="text/plain">
+          <div class="form-group">
+            <label for="name">YOUR NAME</label>
+            <input id="name" name="name" type="text" placeholder="John Doe" />
+          </div>
+          <div class="form-group">
+            <label for="email">YOUR EMAIL</label>
+            <input id="email" name="email" type="email" placeholder="john@company.com" />
+          </div>
+          <div class="form-group">
+            <label for="message">MESSAGE</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button class="btn-send" type="submit">SEND MESSAGE →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 CLIFFORD RAY. DESIGNED & BUILT BY CLIFFORD RAY.</p>
+    <p>NAIROBI, KE | AVAILABLE WORLDWIDE</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
